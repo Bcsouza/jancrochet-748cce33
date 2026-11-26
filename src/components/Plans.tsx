@@ -123,7 +123,7 @@ const Plans = () => {
               size="lg"
               variant="outline"
               className="font-montserrat text-sm md:text-base px-4 md:px-6 min-h-12 h-auto py-4 whitespace-normal rounded-full hover:bg-primary hover:text-primary-foreground transition-all mt-auto w-full sm:w-auto"
-              onClick={() => handleClick('https://pay.kiwify.com.br/3GQtvXU', 'Subscribe', 32.99)}
+              onClick={() => handleClick('https://pay.kiwify.com.br/yCGjjLf', 'Subscribe', 32.99)}
             >
               ASSINAR O CLUBE 🧶
             </Button>
