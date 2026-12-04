@@ -60,10 +60,12 @@ export default {
       backgroundImage: {
         'gradient-elegant': 'var(--gradient-elegant)',
         'gradient-subtle': 'var(--gradient-subtle)',
+        'gradient-featured': 'var(--gradient-featured)',
       },
       boxShadow: {
         'soft': 'var(--shadow-soft)',
         'hover': 'var(--shadow-hover)',
+        'featured': 'var(--shadow-featured)',
       },
       keyframes: {
         "accordion-down": {
