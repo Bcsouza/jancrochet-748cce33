@@ -7,6 +7,7 @@ import bagBeatriz from "@/assets/bag-beatriz.jpeg";
 import bagAurora from "@/assets/bag-aurora.jpeg";
 import bagCharlotte from "@/assets/bag-charlotte.png";
 import bagClutchAurora from "@/assets/bag-clutch-aurora.jpg.asset.json";
+import { individualLessonPrice } from "@/lib/course-offer";
 import { Button } from "@/components/ui/button";
 
 declare global {
@@ -27,12 +28,12 @@ const BagGallery = () => {
     <section id="bolsas-avulsas" className="py-12 md:py-20 px-4 md:px-6 bg-gradient-to-b from-background to-secondary/30">
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-10 md:mb-16 animate-fade-up">
-          <p className="text-primary text-sm font-semibold uppercase mb-3">Black Friday · Bolsas avulsas</p>
+          <p className="text-primary text-sm font-semibold uppercase mb-3">Aulas avulsas</p>
           <h2 className="font-playfair text-3xl md:text-5xl lg:text-5xl font-bold text-primary mb-4 leading-tight">
             Sua próxima bolsa começa aqui
           </h2>
           <p className="font-montserrat text-base md:text-lg text-muted-foreground max-w-2xl mx-auto px-2">
-            Escolha o modelo que mais combina com você. Cada vídeo aula completa por R$ 60 para transformar fios em uma peça que dá orgulho de usar e vender.
+            Escolha o modelo que mais combina com você. Cada vídeo aula completa por R$ {individualLessonPrice} para transformar fios em uma peça que dá orgulho de usar e vender.
           </p>
         </div>
 
@@ -57,10 +58,10 @@ const BagGallery = () => {
               </p>
               <Button 
                 size="lg"
-                className="bf-buy font-montserrat font-semibold text-base md:text-lg rounded-full px-6 md:px-8 min-h-12 h-auto py-3 shadow-soft hover:scale-105 transition-transform w-full sm:w-auto"
-                onClick={() => handlePurchaseClick('https://pay.kiwify.com.br/HoH8dXN', 60)}
+                className="font-montserrat font-semibold text-base md:text-lg rounded-full px-6 md:px-8 min-h-12 h-auto py-3 shadow-soft hover:scale-105 transition-transform w-full sm:w-auto"
+                onClick={() => handlePurchaseClick('https://pay.kiwify.com.br/HoH8dXN', individualLessonPrice)}
               >
-                Comprar agora · R$ 60
+                Comprar agora · R$ {individualLessonPrice}
               </Button>
             </div>
           </div>
@@ -84,10 +85,10 @@ const BagGallery = () => {
               </p>
               <Button 
                 size="lg"
-                className="bf-buy font-montserrat font-semibold text-base md:text-lg rounded-full px-6 md:px-8 min-h-12 h-auto py-3 shadow-soft hover:scale-105 transition-transform w-full sm:w-auto"
-                onClick={() => handlePurchaseClick('https://pay.kiwify.com.br/r1ELM3S', 60)}
+                className="font-montserrat font-semibold text-base md:text-lg rounded-full px-6 md:px-8 min-h-12 h-auto py-3 shadow-soft hover:scale-105 transition-transform w-full sm:w-auto"
+                onClick={() => handlePurchaseClick('https://pay.kiwify.com.br/r1ELM3S', individualLessonPrice)}
               >
-                Comprar agora · R$ 60
+                Comprar agora · R$ {individualLessonPrice}
               </Button>
             </div>
           </div>
@@ -111,10 +112,10 @@ const BagGallery = () => {
               </p>
               <Button 
                 size="lg"
-                className="bf-buy font-montserrat font-semibold text-base md:text-lg rounded-full px-6 md:px-8 min-h-12 h-auto py-3 shadow-soft hover:scale-105 transition-transform w-full sm:w-auto"
-                onClick={() => handlePurchaseClick('https://pay.kiwify.com.br/VoYrghq', 60)}
+                className="font-montserrat font-semibold text-base md:text-lg rounded-full px-6 md:px-8 min-h-12 h-auto py-3 shadow-soft hover:scale-105 transition-transform w-full sm:w-auto"
+                onClick={() => handlePurchaseClick('https://pay.kiwify.com.br/VoYrghq', individualLessonPrice)}
               >
-                Comprar agora · R$ 60
+                Comprar agora · R$ {individualLessonPrice}
               </Button>
             </div>
           </div>
@@ -138,10 +139,10 @@ const BagGallery = () => {
               </p>
               <Button 
                 size="lg"
-                className="bf-buy font-montserrat font-semibold text-base md:text-lg rounded-full px-6 md:px-8 min-h-12 h-auto py-3 shadow-soft hover:scale-105 transition-transform w-full sm:w-auto"
-                onClick={() => handlePurchaseClick('https://pay.kiwify.com.br/Jn9lzdz', 60)}
+                className="font-montserrat font-semibold text-base md:text-lg rounded-full px-6 md:px-8 min-h-12 h-auto py-3 shadow-soft hover:scale-105 transition-transform w-full sm:w-auto"
+                onClick={() => handlePurchaseClick('https://pay.kiwify.com.br/Jn9lzdz', individualLessonPrice)}
               >
-                Comprar agora · R$ 60
+                Comprar agora · R$ {individualLessonPrice}
               </Button>
             </div>
           </div>
@@ -165,10 +166,10 @@ const BagGallery = () => {
               </p>
               <Button 
                 size="lg"
-                className="bf-buy font-montserrat font-semibold text-base md:text-lg rounded-full px-6 md:px-8 min-h-12 h-auto py-3 shadow-soft hover:scale-105 transition-transform w-full sm:w-auto"
-                onClick={() => handlePurchaseClick('https://pay.kiwify.com.br/7GFtmZf', 60)}
+                className="font-montserrat font-semibold text-base md:text-lg rounded-full px-6 md:px-8 min-h-12 h-auto py-3 shadow-soft hover:scale-105 transition-transform w-full sm:w-auto"
+                onClick={() => handlePurchaseClick('https://pay.kiwify.com.br/7GFtmZf', individualLessonPrice)}
               >
-                Comprar agora · R$ 60
+                Comprar agora · R$ {individualLessonPrice}
               </Button>
             </div>
           </div>
@@ -192,10 +193,10 @@ const BagGallery = () => {
               </p>
               <Button 
                 size="lg"
-                className="bf-buy font-montserrat font-semibold text-base md:text-lg rounded-full px-6 md:px-8 min-h-12 h-auto py-3 shadow-soft hover:scale-105 transition-transform w-full sm:w-auto"
-                onClick={() => handlePurchaseClick('https://pay.kiwify.com.br/4D9x4SZ', 60)}
+                className="font-montserrat font-semibold text-base md:text-lg rounded-full px-6 md:px-8 min-h-12 h-auto py-3 shadow-soft hover:scale-105 transition-transform w-full sm:w-auto"
+                onClick={() => handlePurchaseClick('https://pay.kiwify.com.br/4D9x4SZ', individualLessonPrice)}
               >
-                Comprar agora · R$ 60
+                Comprar agora · R$ {individualLessonPrice}
               </Button>
             </div>
           </div>
@@ -219,10 +220,10 @@ const BagGallery = () => {
               </p>
               <Button 
                 size="lg"
-                className="bf-buy font-montserrat font-semibold text-base md:text-lg rounded-full px-6 md:px-8 min-h-12 h-auto py-3 shadow-soft hover:scale-105 transition-transform w-full sm:w-auto"
-                onClick={() => handlePurchaseClick('https://pay.kiwify.com.br/NRmkgUg', 60)}
+                className="font-montserrat font-semibold text-base md:text-lg rounded-full px-6 md:px-8 min-h-12 h-auto py-3 shadow-soft hover:scale-105 transition-transform w-full sm:w-auto"
+                onClick={() => handlePurchaseClick('https://pay.kiwify.com.br/NRmkgUg', individualLessonPrice)}
               >
-                Comprar agora · R$ 60
+                Comprar agora · R$ {individualLessonPrice}
               </Button>
             </div>
           </div>
@@ -246,10 +247,10 @@ const BagGallery = () => {
               </p>
               <Button 
                 size="lg"
-                className="bf-buy font-montserrat font-semibold text-base md:text-lg rounded-full px-6 md:px-8 min-h-12 h-auto py-3 shadow-soft hover:scale-105 transition-transform w-full sm:w-auto"
-                onClick={() => handlePurchaseClick('https://pay.kiwify.com.br/kDMQZZU', 60)}
+                className="font-montserrat font-semibold text-base md:text-lg rounded-full px-6 md:px-8 min-h-12 h-auto py-3 shadow-soft hover:scale-105 transition-transform w-full sm:w-auto"
+                onClick={() => handlePurchaseClick('https://pay.kiwify.com.br/kDMQZZU', individualLessonPrice)}
               >
-                Comprar agora · R$ 60
+                Comprar agora · R$ {individualLessonPrice}
               </Button>
             </div>
           </div>
@@ -273,10 +274,10 @@ const BagGallery = () => {
               </p>
               <Button 
                 size="lg"
-                className="bf-buy font-montserrat font-semibold text-base md:text-lg rounded-full px-6 md:px-8 min-h-12 h-auto py-3 shadow-soft hover:scale-105 transition-transform w-full sm:w-auto"
-                onClick={() => handlePurchaseClick('https://pay.kiwify.com.br/8AjEyhY', 60)}
+                className="font-montserrat font-semibold text-base md:text-lg rounded-full px-6 md:px-8 min-h-12 h-auto py-3 shadow-soft hover:scale-105 transition-transform w-full sm:w-auto"
+                onClick={() => handlePurchaseClick('https://pay.kiwify.com.br/8AjEyhY', individualLessonPrice)}
               >
-                Comprar agora · R$ 60
+                Comprar agora · R$ {individualLessonPrice}
               </Button>
             </div>
           </div>

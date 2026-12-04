@@ -20,7 +20,7 @@ const Plans = () => {
     <section id="planos" className="py-12 md:py-20 px-4 md:px-6 bg-background">
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-10 md:mb-14 animate-fade-up">
-          <p className="text-primary text-sm font-semibold uppercase mb-3">Black Friday JanCrochet</p>
+          <p className="text-primary text-sm font-semibold uppercase mb-3">Curso completo JanCrochet</p>
           <h2 className="font-playfair text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-4">
             Apaixonou por mais de uma? Aprenda todas.
           </h2>
@@ -31,9 +31,9 @@ const Plans = () => {
 
         <div className="max-w-3xl mx-auto">
           {/* Card 1 - Curso Completo */}
-          <div className="bf-featured animate-fade-up bg-campaign text-campaign-foreground rounded-2xl md:rounded-3xl p-6 md:p-8 lg:p-10 border border-primary/20 shadow-soft flex flex-col h-full">
+          <div className="animate-fade-up bg-card text-card-foreground rounded-2xl md:rounded-3xl p-6 md:p-8 lg:p-10 border border-primary/20 shadow-soft flex flex-col h-full">
             <div className="inline-block self-start bg-primary/20 text-primary px-3 md:px-4 py-1 rounded-full text-xs md:text-sm font-montserrat font-semibold mb-4">
-              BLACK FRIDAY · CURSO COMPLETO
+              CURSO COMPLETO
             </div>
             <h3 className="font-playfair text-2xl md:text-3xl font-bold text-foreground mb-3">
               Curso Completo — Todas as 9 Bolsas
@@ -50,7 +50,6 @@ const Plans = () => {
               </span>
             </div>
             <p className="text-sm font-semibold text-primary mb-6">Economize R$ {courseSavings} em relação ao preço original do curso</p>
-            <p className="text-sm font-semibold text-primary mb-6">Promoção válida somente até 30/11.</p>
             <ul className="font-montserrat text-sm md:text-base text-muted-foreground space-y-3 mb-8">
               <li className="flex gap-3">
                 <Check className="h-5 w-5 shrink-0 text-primary" />
@@ -70,7 +69,7 @@ const Plans = () => {
               className="font-montserrat text-sm md:text-base px-4 md:px-6 min-h-12 h-auto py-4 whitespace-normal rounded-full shadow-hover transition-transform mt-auto w-full"
               onClick={() => handleClick('https://pay.kiwify.com.br/iBXyKqe', 'Purchase', courseOffer.price)}
             >
-              GARANTIR AS 9 BOLSAS · R$ 299
+              GARANTIR AS 9 BOLSAS · R$ {courseOffer.price}
             </Button>
           </div>
         </div>

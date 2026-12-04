@@ -6,12 +6,10 @@ import Benefits from "@/components/Benefits";
 import Testimonials from "@/components/Testimonials";
 import FinalCTA from "@/components/FinalCTA";
 import Footer from "@/components/Footer";
-import BlackFridayRibbon from "@/components/BlackFridayRibbon";
 
 const Index = () => {
   return (
-    <div className="black-friday-theme min-h-screen bg-background font-montserrat">
-      <BlackFridayRibbon />
+    <div className="min-h-screen bg-background font-montserrat">
       <Hero />
       <BagGallery />
       <Plans />

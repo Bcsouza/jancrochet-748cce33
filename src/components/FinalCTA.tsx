@@ -1,3 +1,4 @@
+import { courseOffer } from "@/lib/course-offer";
 import { Button } from "@/components/ui/button";
 
 declare global {
@@ -9,7 +10,7 @@ declare global {
 const FinalCTA = () => {
   const handlePurchaseClick = () => {
     if (window.fbq) {
-      window.fbq('track', 'Purchase', { value: 387, currency: 'BRL' });
+      window.fbq('track', 'Purchase', { value: courseOffer.price, currency: 'BRL' });
     }
     window.open('https://pay.kiwify.com.br/iBXyKqe', '_blank');
   };
@@ -18,12 +19,12 @@ const FinalCTA = () => {
     <section id="cta-section" className="py-12 md:py-20 px-4 md:px-6 bg-gradient-elegant relative overflow-hidden">
       <div className="relative z-10 max-w-3xl mx-auto text-center px-2">
         <div className="animate-fade-up">
-          <p className="text-sm font-semibold uppercase text-primary mb-4">Black Friday · Somente até 30/11</p>
+          <p className="text-sm font-semibold uppercase text-primary mb-4">Curso Completo JanCrochet</p>
           <h2 className="font-playfair text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-4 md:mb-6 leading-tight">
             Seu próximo passo: criar as 9 bolsas exclusivas
           </h2>
           <p className="font-montserrat text-base md:text-lg lg:text-xl text-muted-foreground mb-8 md:mb-10">
-            Nesta Black Friday, escolha o Curso Completo por R$ 299 e transforme sua vontade de criar em peças de verdade.
+            Escolha o Curso Completo por R$ {courseOffer.price} e transforme sua vontade de criar em peças de verdade.
           </p>
         </div>
 
@@ -33,7 +34,7 @@ const FinalCTA = () => {
             className="font-montserrat font-semibold text-base md:text-lg px-8 md:px-12 py-6 md:py-7 rounded-full bg-primary hover:bg-primary/90 text-primary-foreground shadow-soft hover:shadow-hover transition-all duration-300 hover:scale-105 w-full sm:w-auto"
             onClick={handlePurchaseClick}
           >
-            Quero o curso por R$ 299
+            Quero o curso por R$ {courseOffer.price}
           </Button>
         </div>
 
